@@ -121,7 +121,27 @@ All responses are JSON in the form `{"success": true/false, "data": ..., "error"
 - **Fare estimate**: computed client-side in `script.js` from distance × per-km rate by vehicle type (demo logic — adjust as needed).
 - Client-side "session" (who's logged in) is kept in `sessionStorage` for the browser tab only, not persisted long-term — reasonable for a coursework demo.
 
+
+
 ## 6. Postman / Screenshot Checklist (for submission)
+outputs:
+##admin page
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ba5b1653-6872-496d-b80d-3106f2c925be" />
+lANDING PAGE
+<img width="1917" height="962" alt="image" src="https://github.com/user-attachments/assets/3779d440-9a22-4f4a-bd9e-8e298628aadf" />
+
+register page
+<img width="1912" height="878" alt="image" src="https://github.com/user-attachments/assets/949b9401-4170-4985-a957-ac9b7d883795" />
+
+login page
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/024f8e88-2f65-48b2-8f26-2dfd6dd21fb7" />
+book a ride page
+<img width="1917" height="902" alt="image" src="https://github.com/user-attachments/assets/b458f15e-b6ae-4cf7-a1fd-45b2354b5780" />
+drivers page
+<img width="1917" height="652" alt="image" src="https://github.com/user-attachments/assets/1ff789cc-8bad-43af-b208-8ce2b9a3ffad" />
+user dashbord page
+<img width="1917" height="617" alt="image" src="https://github.com/user-attachments/assets/802d19ff-52b4-4ce9-996c-f8a385961cf6" />
+
 
 - SQLite DB screenshot: open `Backend/db.sqlite3` with DB Browser for SQLite after adding a few records.
 - Postman: test each of the 21 endpoints above and screenshot the responses.
