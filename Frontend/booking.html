@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book a Ride | GoRide Taxi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">🚕 GoRide</div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="drivers.html">Drivers</a></li>
+    <li><a href="ride_history.html">Ride History</a></li>
+    <li><a href="customer_dashboard.html">Dashboard</a></li>
+  </ul>
+</nav>
+
+<div class="container">
+  <div class="form-card" style="max-width:560px;">
+    <h2 class="section-title">Book a Ride</h2>
+    <form id="bookingForm">
+      <div class="form-group">
+        <label for="pickup_location">Pickup Location</label>
+        <input type="text" id="pickup_location" required>
+      </div>
+      <div class="form-group">
+        <label for="drop_location">Drop Location</label>
+        <input type="text" id="drop_location" required>
+      </div>
+      <div class="form-group">
+        <label for="distance">Estimated Distance (km)</label>
+        <input type="number" id="distance" min="1" step="0.1" required>
+      </div>
+      <div class="form-group">
+        <label for="vehicle_type">Vehicle Type</label>
+        <select id="vehicle_type" required>
+          <option value="">Select vehicle type</option>
+          <option value="Sedan">Sedan</option>
+          <option value="Hatchback">Hatchback</option>
+          <option value="SUV">SUV</option>
+          <option value="Auto">Auto</option>
+          <option value="Bike">Bike</option>
+          <option value="Luxury">Luxury</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="driver_name">Available Driver</label>
+        <select id="driver_name" required>
+          <option value="">Select a driver</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="booking_date">Booking Date</label>
+        <input type="date" id="booking_date" required>
+      </div>
+
+      <div id="fareEstimate" class="fare-estimate">Estimated Fare: Rs. --</div>
+
+      <button type="submit" class="btn btn-block">Book Ride</button>
+      <div id="formMessage" class="message"></div>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

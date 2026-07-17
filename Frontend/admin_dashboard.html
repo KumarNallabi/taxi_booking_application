@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard | GoRide Taxi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">🚕 GoRide Admin</div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+  </ul>
+</nav>
+
+<div class="container">
+  <h2 class="section-title">Admin Dashboard</h2>
+
+  <div class="tab-buttons" id="adminTabs">
+    <button class="tab-btn" data-tab="customers">Customers</button>
+    <button class="tab-btn" data-tab="drivers">Drivers</button>
+    <button class="tab-btn" data-tab="vehicles">Vehicles</button>
+    <button class="tab-btn" data-tab="bookings">Bookings</button>
+    <button class="tab-btn" data-tab="payments">Payments</button>
+  </div>
+
+  <div id="adminContent" class="card">
+    <p>Loading...</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

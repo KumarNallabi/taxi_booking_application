@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Customer Dashboard | GoRide Taxi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">🚕 GoRide</div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="booking.html">Book a Ride</a></li>
+    <li><a href="ride_history.html">Ride History</a></li>
+    <li><a href="#" id="logoutBtn">Logout</a></li>
+  </ul>
+</nav>
+
+<div class="container" id="dashboardSummary">
+  <h2 class="section-title">Welcome, <span id="welcomeName">Customer</span> 👋</h2>
+
+  <div class="stats-grid">
+    <div class="stat-card"><h3 id="totalRides">0</h3><p>Total Rides</p></div>
+    <div class="stat-card"><h3 id="completedRides">0</h3><p>Completed Rides</p></div>
+    <div class="stat-card"><h3 id="upcomingRides">0</h3><p>Upcoming Rides</p></div>
+  </div>
+
+  <h2 class="section-title" style="margin-top:36px;">Payment History</h2>
+  <div id="paymentHistory">
+    <p>Loading...</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

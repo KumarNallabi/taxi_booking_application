@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payment | GoRide Taxi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">🚕 GoRide</div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="ride_history.html">Ride History</a></li>
+    <li><a href="customer_dashboard.html">Dashboard</a></li>
+  </ul>
+</nav>
+
+<div class="container">
+  <div class="form-card">
+    <h2 class="section-title">Payment</h2>
+    <form id="paymentForm">
+      <div class="form-group">
+        <label for="booking_id">Booking</label>
+        <select id="booking_id" required>
+          <option value="">Select a booking</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="customer_name">Customer Name</label>
+        <input type="text" id="customer_name" placeholder="(auto-filled if logged in)">
+      </div>
+      <div class="form-group">
+        <label for="amount">Total Fare (Rs.)</label>
+        <input type="number" id="amount" step="0.01" required>
+      </div>
+      <div class="form-group">
+        <label for="payment_method">Payment Method</label>
+        <select id="payment_method" required>
+          <option value="">Select payment method</option>
+          <option value="UPI">UPI</option>
+          <option value="Credit Card">Credit Card</option>
+          <option value="Debit Card">Debit Card</option>
+          <option value="Wallet">Wallet</option>
+          <option value="Cash">Cash</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-block">Confirm Payment</button>
+      <div id="formMessage" class="message"></div>
+    </form>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
